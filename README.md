@@ -6,6 +6,12 @@ Turn any floor plan image, hand-drawn sketch, or text description — paired wit
 
 ---
 
+## Visual Preview / 效果预览
+
+| 3D Isometric Cutaway (全局 3D 剖面) | First-Person Walkthrough (第一人称入户漫游) |
+| :---: | :---: |
+| ![3D Cutaway](assets/preview-cutaway.webp) | ![First-Person Walkthrough](assets/preview-walkthrough.webp) |
+
 ## 核心特性 / Features
 
 - **一键风格与陈设生成 (One-Click Interior Styling & Furnishing)**
