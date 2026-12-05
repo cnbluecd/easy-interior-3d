@@ -1,0 +1,18 @@
+units("mm")
+
+// Kitchen island with beveled travertine stone countertop & recessed steel sink basin
+// Run: npx -y forma-3d eval --strict --critique --out kitchen_island.glb examples/kitchen-island.forma
+
+base = box(2200, 860, 840)
+  | mat("warm_oak", color=(0.68, 0.56, 0.43), metallic=0.0, roughness=0.65)
+
+counter = box(2240, 900, 40)
+  | bevel(8, select="top_rim")
+  | on(base)
+  | cut(box(680, 440, 120) | translate(420, 0, 860))
+  | mat("travertine", color=(0.86, 0.83, 0.78), metallic=0.0, roughness=0.35)
+
+sink_basin = box(680, 440, 210)
+  | shell(12, open="top")
+  | translate(420, 0, 670)
+  | mat("brushed_steel", color=(0.72, 0.74, 0.76), metallic=0.85, roughness=0.28)
